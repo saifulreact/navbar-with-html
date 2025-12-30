@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+/* ===================== common css part start =================== */
+*{
+    margin: 0;
+    padding: 0;
+    outline: none;
+    box-sizing: border-box;
+}
+ul,li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+.container{
+    width: 1320px;
+    margin:  0 auto ;
+   
+}
+
+:root{
+    --font-inter:"Inter", sans-serif;
+}
+body{
+    background: #94B4C1;
+}
+/* ===================== common css part end =================== */
+nav{
+    margin-top: 8px;
+    margin-bottom: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 10px;
+    background: rgba(114, 160, 114, 0.404);
+    border-radius: 10px;
+}
+.logo_col img{
+    width: 81px;
+    height: 23px;
+}
+
+.menu ul {
+    display: flex;
+    gap: 40px;
+   
+}
+.menu ul li a{
+     color: #28353D;
+     font-family: var(--font-inter);
+     font-size: 12px;
+     font-weight: 400;
+
+}
+
+.btn{
+    display: flex;
+}
+.line{
+    width: 1px;
+    height: 16px;
+    background: #E2E6E9;
+    margin: 0 16px;
+}
+.btn a {
+    color: #28353D;
+    font-size: 12px;
+    font-weight: 400;
+    font-family: var(--font-inter);
+}
+
+.lastbtn{
+    margin-right: 15px;
+}
+/* ============= navbar pa */
+
+
+/* ======== responsive part start ==================== */
+@media   (max-width:575px){
+    nav{
+        display: flex;
+        flex-direction: column;
+    }
+   .logo_col img {
+	width: 196px;
+	height: 65px;
+	margin: 20px;
+}
+.menu ul {
+    display: flex;
+    flex-direction: column;
+    background: green;
+    padding: 20px ;
+    border-radius: 10px;
+    gap: 5px;
+    margin-bottom: 10px;
+}
+.btn{
+    margin: 10px 0;
+}
+
+}
+
+/* ============ medium============= */
+@media (min-width:576px)  and (max-width:768px){
+    nav{
+        background: #EBF4DD;
+        
+    }
+}
+
+@media (min-width:769px) and (max-width:992px){
+    nav{
+        background: aqua;
+    }
+}
